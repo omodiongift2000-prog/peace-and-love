@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Peace & Love – First Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+
+    <h1>Peace & Love</h1>
+    <div class="subtitle">First Game – Genesis Chapter 1</div>
+
+    <div id="startScreen">
+        <input type="text" id="username" placeholder="Enter your username">
+        <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <div id="gameScreen" class="hidden">
+        <div class="info">
+            <span id="timer">01:00</span>
+            <span id="score">Score: 0</span>
+        </div>
+
+        <div id="question" class="question"></div>
+        <div id="options" class="options"></div>
+    </div>
+
+    <div id="endScreen" class="hidden">
+        <h2>Time's Up!</h2>
+        <p id="finalScore"></p>
+        <button onclick="location.reload()">Play Again</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
